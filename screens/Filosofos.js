@@ -1,18 +1,17 @@
 import React from 'react';
-import {StyleSheet, Text, View, Image, TouchableOpacity, ScrollView} from 'react-native';
-import * as Speech from  'expo-speech';
-import { StatusBar } from 'expo-status-bar';
+import {StyleSheet, Text, View, Image, TouchableOpacity} from 'react-native';
 
 const filosofos = [
     {
         id: 1,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
-        obras: [
+       obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -22,12 +21,13 @@ const filosofos = [
      {
         id: 2,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -37,12 +37,13 @@ const filosofos = [
      {
         id: 3,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -52,12 +53,13 @@ const filosofos = [
      {
         id: 4,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
-        obras: [
+       obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -67,12 +69,13 @@ const filosofos = [
      {
         id: 5,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
-        obras: [
+       obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -82,12 +85,13 @@ const filosofos = [
      {
         id: 6,
         nome: " ",
-        anos: " ",
+        epoca: " ",
         local: " ",
-        imagem_F: require('../assets/ aa.jpg'),
+        imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [
             {
+                imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -95,3 +99,35 @@ const filosofos = [
         ]
     }
 ]
+export default function Lst({navigation}){
+    const criaItem =({item}) => (
+      <TouchableOpacity 
+        style={styles.itemLista}
+        onPress = { () =>
+            navigation.navigate('Detalhes_filosofos',{
+               filosofos: item
+            })
+        }
+      >
+        <Image source = {item.imagem_F} style = {styles.listaImg}/>
+        <View style={styles.listaDetalhes}>
+        <Text style={styles.textoF}>Nome:
+        <Text style={styles.textoN}> {item.nome}</Text></Text>
+        <Text style={styles.textoF}>Época:
+        <Text style={styles.textoN}> {item.epoca}</Text></Text>
+      </View>
+      </TouchableOpacity>
+    )
+     return (
+      <View style={styles.listaContainer}>
+      <FlatList
+        data={filosofos}
+        renderItem={criaItem}
+        keyExtractor={item => item.id.toString()}
+        horizontal={true}
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={styles.contemFlatList}
+      />
+    </View>
+    );
+}

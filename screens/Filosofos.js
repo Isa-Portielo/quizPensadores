@@ -4,11 +4,11 @@ import {StyleSheet, Text, View, Image, TouchableOpacity} from 'react-native';
 const filosofos = [
     {
         id: 1,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Sócrates",
+        epoca: "470 a.C. – 399 a.C.",
+        local: "Atenas, Grécia",
+        imagem_F: require('../assets/socra.jpg'),
+        conceitos: "Ironia socrática, maiêutica, ética e virtude, autoconhecimento.",
        obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -20,11 +20,11 @@ const filosofos = [
     },
      {
         id: 2,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Platão",
+        epoca: "428 a.C. – 348 a.C.",
+        local: "Atenas, Grécia",
+        imagem_F: require('../assets/platao.jpg'),
+        conceitos: "Teoria das Ideias, Alegoria da Caverna, ética e política.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -36,11 +36,11 @@ const filosofos = [
     },
      {
         id: 3,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Aristóteles",
+        epoca: "384 a.C. – 322 a.C.",
+        local: "Estagira, Grécia",
+        imagem_F: require('../assets/aristoteles.jpg'),
+        conceitos: "Lógica, ética, política, metafísica.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -52,14 +52,14 @@ const filosofos = [
     },
      {
         id: 4,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Hannah Arendt",
+        epoca: "1906 – 1975",
+        local: "Linden-Mitte, Alemanha",
         imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        conceitos: "Banalidade do mal, totalitarismo, vita activa.",
        obras: [
             {
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/hannah.jpg'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -68,11 +68,11 @@ const filosofos = [
     },
      {
         id: 5,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Simone de Beauvoir",
+        epoca: "1908 – 1986",
+        local: "Paris, França",
+        imagem_F: require('../assets/simone2.webp'),
+        conceitos: "O Outro, imanência e transcendência, liberdade e responsabilidade, questão feminina.",
        obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -84,11 +84,11 @@ const filosofos = [
     },
      {
         id: 6,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Ailton Krenak",
+        epoca: "1953 – presente",
+        local: "Brasil",
+        imagem_F: require('../assets/ailton.jpg'),
+        conceitos: "Antropologia, ecologia, ancestralidade e resistência indígena, humanidade zumbi.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),

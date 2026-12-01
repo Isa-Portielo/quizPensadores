@@ -4,11 +4,11 @@ import {StyleSheet, Text, View, Image, TouchableOpacity} from 'react-native';
 const sociologos = [
     {
         id: 1,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Karl Marx",
+        epoca: "1818 – 1883",
+        local: "Tréveris, Alemanha",
+        imagem_S: require('../assets/karl2.jpg'),
+        conceitos: "Materialismo histórico, luta de classes, alienação.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -20,11 +20,11 @@ const sociologos = [
     },
      {
         id: 2,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Max Weber",
+        epoca: "1864 – 1920",
+        local: "Erfurt, Alemanha",
+        imagem_S: require('../assets/max.jpg'),
+        conceitos: "Ação social, tipo ideal, autoridade.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -36,11 +36,11 @@ const sociologos = [
     },
      {
         id: 3,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Émile Durkheim",
+        epoca: "1858 – 1917",
+        local: "Épinal, França",
+        imagem_S: require('../assets/Durkheim.jpg'),
+        conceitos: "Função social, anomia, consciência coletiva.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -52,11 +52,11 @@ const sociologos = [
     },
      {
         id: 4,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
-        conceitos: " ",
+        nome: "Michel Foucault",
+        epoca: "1926 – 1984",
+        local: "Poitiers, França",
+        imagem_S: require('../assets/foucalt.jpg'),
+        conceitos: "Poder, disciplina, biopoder e biopolítica, genealogia, governamentalidade.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -68,10 +68,10 @@ const sociologos = [
     },
      {
         id: 5,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
+        nome: "Lélia Gonzalez",
+        epoca: "1935 – 1994",
+        local: "Belo Horizonte, Brasil",
+        imagem_S: require('../assets/lelia.jpeg'),
         conceitos: " ",
        obras: [
             {
@@ -84,10 +84,10 @@ const sociologos = [
     },
      {
         id: 6,
-        nome: " ",
-        epoca: " ",
-        local: " ",
-        imagem_S: require('../assets/icon.png'),
+        nome: "Zygmunt Bauman",
+        epoca: "1925 – 2017",
+        local: "Poznań, Polônia",
+        imagem_S: require('../assets/bauman.jpg'),
         conceitos: " ",
        obras: [
             {

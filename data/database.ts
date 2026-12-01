@@ -98,7 +98,7 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
         },
         
         async delete(db: SQLite.SQLiteDatabase, id: number){
-            return db.runAsync('DELETE FROM projetos WHERE id = ?', [id]);
+            return db.runAsync('DELETE FROM usuarios WHERE id = ?', [id]);
         },
         
         };

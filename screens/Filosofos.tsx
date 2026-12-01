@@ -16,6 +16,20 @@ const filosofos = [
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
             }
         ]
     },
@@ -28,7 +42,21 @@ const filosofos = [
         conceitos: "Teoria das Ideias, Alegoria da Caverna, ética e política.",
         obras: [
             {
-                 id: 1,
+                id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -44,8 +72,22 @@ const filosofos = [
         imagem_F: require('../assets/aristoteles.jpg'),
         conceitos: "Lógica, ética, política, metafísica.",
         obras: [
-            {
+             {
                 id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -61,8 +103,22 @@ const filosofos = [
         imagem_F: require('../assets/hannah.jpg'),
         conceitos: "Banalidade do mal, totalitarismo, vita activa.",
        obras: [
-            {
+             {
                 id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -78,7 +134,22 @@ const filosofos = [
         imagem_F: require('../assets/simone2.webp'),
         conceitos: "O Outro, imanência e transcendência, liberdade e responsabilidade, questão feminina.",
        obras: [
-            {   id: 1,
+             {
+                id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -94,8 +165,22 @@ const filosofos = [
         imagem_F: require('../assets/ailton.jpg'),
         conceitos: "Antropologia, ecologia, ancestralidade e resistência indígena, humanidade zumbi.",
         obras: [
-            {
+             {
                 id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,

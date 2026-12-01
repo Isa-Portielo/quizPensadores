@@ -16,6 +16,20 @@ const sociologos = [
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
             }
         ]
     },
@@ -33,6 +47,20 @@ const sociologos = [
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
             }
         ]
     },
@@ -45,7 +73,21 @@ const sociologos = [
         conceitos: "Função social, anomia, consciência coletiva.",
         obras: [
             {
-                id: 1,  
+                id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -67,6 +109,20 @@ const sociologos = [
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
             }
         ]
     },
@@ -78,8 +134,22 @@ const sociologos = [
         imagem_S: require('../assets/lelia.jpeg'),
         conceitos: " ",
        obras: [
-            {
+             {
                 id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -97,6 +167,20 @@ const sociologos = [
        obras: [
             {
                 id: 1,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 2,
+                imagem_O: require('../assets/icon.png'),
+                titulo: " ",
+                ano_lancamento: 1900,
+                descricao: " "
+            },
+            {
+                id: 3,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,

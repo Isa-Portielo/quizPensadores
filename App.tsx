@@ -39,7 +39,6 @@ export default function App() {
         <Tab.Screen name="Filosofos" component={Filosofos} />
         <Tab.Screen name="Sociologos" component={Sociologos}/>
       </Tab.Navigator>
-
    </NavigationContainer>
   );
 }

@@ -4,9 +4,9 @@ import {StyleSheet, Text, View, Image, TouchableOpacity} from 'react-native';
 const filosofos = [
     {
         id: 1,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Sócrates",
+        epoca: "470 a.C. – 399 a.C.",
+        local: "Atenas, Grécia",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
        obras: [
@@ -20,9 +20,9 @@ const filosofos = [
     },
      {
         id: 2,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Platão",
+        epoca: "428 a.C. – 348 a.C.",
+        local: "Atenas, Grécia",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [
@@ -36,9 +36,9 @@ const filosofos = [
     },
      {
         id: 3,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Aristóteles",
+        epoca: "384 a.C. – 322 a.C.",
+        local: "Estagira, Grécia",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [
@@ -52,9 +52,9 @@ const filosofos = [
     },
      {
         id: 4,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Hannah Arendt",
+        epoca: "1906 – 1975",
+        local: "Linden-Mitte, Alemanha",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
        obras: [
@@ -68,9 +68,9 @@ const filosofos = [
     },
      {
         id: 5,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Simone de Beauvoir",
+        epoca: "1908 – 1986",
+        local: "Paris, França",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
        obras: [
@@ -84,9 +84,9 @@ const filosofos = [
     },
      {
         id: 6,
-        nome: " ",
-        epoca: " ",
-        local: " ",
+        nome: "Ailton Krenak",
+        epoca: "1953 – presente",
+        local: "Brasil",
         imagem_F: require('../assets/icon.png'),
         conceitos: " ",
         obras: [

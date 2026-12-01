@@ -6,11 +6,11 @@ export default function Home ({navigation}) {
     return(
         <View style ={styles.container}>
             <Text style={styles.nome}>
-                Filosofos e Sociologos
+                Filósofos e Sociólogos
             </Text>
             <Text style={styles.texto}>
-                Conheça alguns filosofos e sociologos classicos e modernos/contemporaneos,
-                 e saiba mais sobre suas ideias e pensamentos.
+                Conheça alguns filósofos e sociólogos clássicos e modernos/contemporâneos,
+                suas ideias e pensamentos.
             </Text>
         </View>
     )

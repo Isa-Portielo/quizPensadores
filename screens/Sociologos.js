@@ -8,7 +8,7 @@ const sociologos = [
         epoca: "1818 – 1883",
         local: "Tréveris, Alemanha",
         imagem_S: require('../assets/karl2.jpg'),
-        conceitos: " ",
+        conceitos: "Materialismo histórico, luta de classes, alienação.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -24,7 +24,7 @@ const sociologos = [
         epoca: "1864 – 1920",
         local: "Erfurt, Alemanha",
         imagem_S: require('../assets/max.jpg'),
-        conceitos: " ",
+        conceitos: "Ação social, tipo ideal, autoridade.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -40,7 +40,7 @@ const sociologos = [
         epoca: "1858 – 1917",
         local: "Épinal, França",
         imagem_S: require('../assets/Durkheim.jpg'),
-        conceitos: " ",
+        conceitos: "Função social, anomia, consciência coletiva.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -52,11 +52,11 @@ const sociologos = [
     },
      {
         id: 4,
-        nome: "Michel Foucalt",
+        nome: "Michel Foucault",
         epoca: "1926 – 1984",
         local: "Poitiers, França",
         imagem_S: require('../assets/foucalt.jpg'),
-        conceitos: " ",
+        conceitos: "Poder, disciplina, biopoder e biopolítica, genealogia, governamentalidade.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),

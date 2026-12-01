@@ -8,7 +8,7 @@ const filosofos = [
         epoca: "470 a.C. – 399 a.C.",
         local: "Atenas, Grécia",
         imagem_F: require('../assets/socra.jpg'),
-        conceitos: " ",
+        conceitos: "Ironia socrática, maiêutica, ética e virtude, autoconhecimento.",
        obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -24,7 +24,7 @@ const filosofos = [
         epoca: "428 a.C. – 348 a.C.",
         local: "Atenas, Grécia",
         imagem_F: require('../assets/platao.jpg'),
-        conceitos: " ",
+        conceitos: "Teoria das Ideias, Alegoria da Caverna, ética e política.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -40,7 +40,7 @@ const filosofos = [
         epoca: "384 a.C. – 322 a.C.",
         local: "Estagira, Grécia",
         imagem_F: require('../assets/aristoteles.jpg'),
-        conceitos: " ",
+        conceitos: "Lógica, ética, política, metafísica.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -56,7 +56,7 @@ const filosofos = [
         epoca: "1906 – 1975",
         local: "Linden-Mitte, Alemanha",
         imagem_F: require('../assets/icon.png'),
-        conceitos: " ",
+        conceitos: "Banalidade do mal, totalitarismo, vita activa.",
        obras: [
             {
                 imagem_O: require('../assets/hannah.jpg'),
@@ -72,7 +72,7 @@ const filosofos = [
         epoca: "1908 – 1986",
         local: "Paris, França",
         imagem_F: require('../assets/simone2.webp'),
-        conceitos: " ",
+        conceitos: "O Outro, imanência e transcendência, liberdade e responsabilidade, questão feminina.",
        obras: [
             {
                 imagem_O: require('../assets/icon.png'),
@@ -88,7 +88,7 @@ const filosofos = [
         epoca: "1953 – presente",
         local: "Brasil",
         imagem_F: require('../assets/ailton.jpg'),
-        conceitos: " ",
+        conceitos: "Antropologia, ecologia, ancestralidade e resistência indígena, humanidade zumbi.",
         obras: [
             {
                 imagem_O: require('../assets/icon.png'),

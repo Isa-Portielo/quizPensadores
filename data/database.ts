@@ -5,12 +5,14 @@ const DB_NAME = 'nossoBanco.db';
 export interface Usuario {
     id: number;
     nome: string;
+    imagem: string | null;
     email: string;
     senha: string;
 }
 
 export interface Comentario {
     id: number;
+    imagem: string | null;
     nota: number;
     descricao: string;
     usuario_id: number;
@@ -24,12 +26,14 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
             CREATE TABLE IF NOT EXISTS usuarios (
              id INTEGER PRIMARY KEY AUTOINCREMENT,
              nome TEXT NOT NULL,
+             imagem TEXT,
              email TEXT NOT NULL,
              senha TEXT NOT NULL
             );
 
             CREATE TABLE IF NOT EXISTS comentarios (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
+            imagem TEXT,
             nota INTEGER NOT NULL,
             descricao TEXT NOT NULL,
             usuario_id INTEGER NOT NULL
@@ -40,8 +44,8 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
         const colunasUsuarios = await db.getAllAsync<{ name: string}>(
             'PRAGMA table_info(usuarios)'
         );
-        if(!colunasUsuarios.some((coluna)=> coluna.name === 'nome')){
-            await db.execAsync('ALTER TABLE usuarios ADD COLUMN nome TEXT');
+        if(!colunasUsuarios.some((coluna)=> coluna.name === 'imagem')){
+            await db.execAsync('ALTER TABLE usuarios ADD COLUMN imagem TEXT');
         }
 
         const colunasComentarios = await db.getAllAsync<{name:string}>(
@@ -94,7 +98,7 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
         },
         
         async delete(db: SQLite.SQLiteDatabase, id: number){
-            return db.runAsync('DELETE FROM usuarios WHERE id = ?', [id]);
+            return db.runAsync('DELETE FROM projetos WHERE id = ?', [id]);
         },
         
         };

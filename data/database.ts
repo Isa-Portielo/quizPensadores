@@ -56,7 +56,7 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
     export const usuarioService = { 
         async create(db: SQLite.SQLiteDatabase, nome: string, email: string, senha: string){
             return db.runAsync(
-                'INSERT INTO usuarios (nome, email, senha) VALUES(?,?,?,?)',
+                'INSERT INTO usuarios (nome, email, senha) VALUES(?,?,?)',
                 [nome, email, senha]
             );
         },
@@ -84,7 +84,6 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
     export const dbService ={
         async create(
             db: SQLite.SQLiteDatabase,
-            id: number,
             nota: string,
             descricao: string,
             usuarioId: number

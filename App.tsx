@@ -20,7 +20,7 @@ export default function App() {
   return (
     <NavigationContainer>
         <Tab.Navigator
-        screenOptions={({ route }) => ({
+        screenOptions={({route}) => ({
           tabBarIcon: ({ color, size }) => {
             const icons = {
               Home: 'pin-outline',
@@ -35,6 +35,7 @@ export default function App() {
           headerShown: false
         })}
       >
+        
         <Tab.Screen name="Home" component={Home} />
         <Tab.Screen name="Filosofos" component={Filosofos} />
         <Tab.Screen name="Sociologos" component={Sociologos}/>

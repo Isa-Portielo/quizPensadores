@@ -7,7 +7,7 @@ const sociologos = [
         nome: "Karl Marx",
         epoca: "1818 – 1883",
         local: "Tréveris, Alemanha",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/karl2.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -23,7 +23,7 @@ const sociologos = [
         nome: "Max Weber",
         epoca: "1864 – 1920",
         local: "Erfurt, Alemanha",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/max.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -39,7 +39,7 @@ const sociologos = [
         nome: "Émile Durkheim",
         epoca: "1858 – 1917",
         local: "Épinal, França",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/Durkheim.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -55,7 +55,7 @@ const sociologos = [
         nome: "Michel Foucalt",
         epoca: "1926 – 1984",
         local: "Poitiers, França",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/foucalt.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -71,7 +71,7 @@ const sociologos = [
         nome: "Lélia Gonzalez",
         epoca: "1935 – 1994",
         local: "Belo Horizonte, Brasil",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/lelia.jpeg'),
         conceitos: " ",
        obras: [
             {
@@ -87,7 +87,7 @@ const sociologos = [
         nome: "Zygmunt Bauman",
         epoca: "1925 – 2017",
         local: "Poznań, Polônia",
-        imagem_S: require('../assets/icon.png'),
+        imagem_S: require('../assets/bauman.jpg'),
         conceitos: " ",
        obras: [
             {

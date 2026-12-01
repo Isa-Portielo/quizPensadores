@@ -7,7 +7,7 @@ const filosofos = [
         nome: "Sócrates",
         epoca: "470 a.C. – 399 a.C.",
         local: "Atenas, Grécia",
-        imagem_F: require('../assets/icon.png'),
+        imagem_F: require('../assets/socra.jpg'),
         conceitos: " ",
        obras: [
             {
@@ -23,7 +23,7 @@ const filosofos = [
         nome: "Platão",
         epoca: "428 a.C. – 348 a.C.",
         local: "Atenas, Grécia",
-        imagem_F: require('../assets/icon.png'),
+        imagem_F: require('../assets/platao.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -39,7 +39,7 @@ const filosofos = [
         nome: "Aristóteles",
         epoca: "384 a.C. – 322 a.C.",
         local: "Estagira, Grécia",
-        imagem_F: require('../assets/icon.png'),
+        imagem_F: require('../assets/aristoteles.jpg'),
         conceitos: " ",
         obras: [
             {
@@ -59,7 +59,7 @@ const filosofos = [
         conceitos: " ",
        obras: [
             {
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/hannah.jpg'),
                 titulo: " ",
                 ano_lancamento: 1900,
                 descricao: " "
@@ -71,7 +71,7 @@ const filosofos = [
         nome: "Simone de Beauvoir",
         epoca: "1908 – 1986",
         local: "Paris, França",
-        imagem_F: require('../assets/icon.png'),
+        imagem_F: require('../assets/simone2.webp'),
         conceitos: " ",
        obras: [
             {
@@ -87,7 +87,7 @@ const filosofos = [
         nome: "Ailton Krenak",
         epoca: "1953 – presente",
         local: "Brasil",
-        imagem_F: require('../assets/icon.png'),
+        imagem_F: require('../assets/ailton.jpg'),
         conceitos: " ",
         obras: [
             {

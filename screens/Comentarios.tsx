@@ -68,7 +68,7 @@ export default function Comentarios({banco, usuario}: {
     }
 
     async function excluirComentario(id: number) {
-        await dbService.delete(banco, id, usuario.id);
+        await dbService.delete(banco, id);
         carregarComentarios();
     }
 
@@ -85,7 +85,7 @@ export default function Comentarios({banco, usuario}: {
 
             <Text style={styles.texto}>Nota (1 a 5)</Text>
 
-            <TextInput style={styles.input} placeholder="Digite uma nota de 1 a 5" value={nota} onChangeText={setNota}/>
+            <TextInput style={styles.input} placeholder="Digite uma nota de 1 a 5 para algum pensador" value={nota} onChangeText={setNota}/>
 
             <Text style={styles.texto}>Descrição</Text>
 
@@ -144,3 +144,118 @@ export default function Comentarios({banco, usuario}: {
         </View>
     );
 }
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        paddingHorizontal: 22,
+        paddingTop: 28,
+        backgroundColor: '#FFF6D8',
+    },
+    titulo: {
+        marginBottom: 20,
+        color: '#49382D',
+        fontSize: 28,
+        fontWeight: '700',
+    },
+    texto: {
+        marginBottom: 8,
+        color: '#C95118',
+        fontSize: 14,
+        fontWeight: '600',
+    },
+    input: {
+        minHeight: 48,
+        marginBottom: 16,
+        paddingHorizontal: 14,
+        borderWidth: 1,
+        borderColor: '#EBC64F',
+        borderRadius: 11,
+        backgroundColor: '#FFFEFA',
+        color: '#49382D',
+        fontSize: 15,
+    },
+    inputDescricao: {
+        minHeight: 88,
+        marginBottom: 16,
+        paddingHorizontal: 14,
+        paddingTop: 12,
+        borderWidth: 1,
+        borderColor: '#EBC64F',
+        borderRadius: 11,
+        backgroundColor: '#FFFEFA',
+        color: '#49382D',
+        fontSize: 15,
+        textAlignVertical: 'top',
+    },
+    botao: {
+        minHeight: 48,
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginBottom: 10,
+        borderRadius: 11,
+        backgroundColor: '#E16B2D',
+    },
+    botaoCancelar: {
+        minHeight: 46,
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginBottom: 10,
+        borderWidth: 1,
+        borderColor: '#E6AD28',
+        borderRadius: 11,
+        backgroundColor: '#FFF0B8',
+    },
+    textoBotao: {
+        color: '#FFFCF5',
+        fontSize: 14,
+        fontWeight: '700',
+    },
+    subtitulo: {
+        marginTop: 14,
+        marginBottom: 12,
+        color: '#49382D',
+        fontSize: 18,
+        fontWeight: '700',
+    },
+    cartao: {
+        marginBottom: 12,
+        padding: 16,
+        borderWidth: 1,
+        borderColor: '#F0C34A',
+        borderRadius: 12,
+        backgroundColor: '#FFFEFA',
+    },
+    nota: {
+        marginBottom: 8,
+        color: '#C95118',
+        fontSize: 15,
+        fontWeight: '700',
+    },
+    descricao: {
+        color: '#59483B',
+        fontSize: 15,
+        lineHeight: 22,
+    },
+    botoes: {
+        flexDirection: 'row',
+        gap: 10,
+        marginTop: 14,
+    },
+    botaoEditar: {
+        flex: 1,
+        alignItems: 'center',
+        justifyContent: 'center',
+        minHeight: 40,
+        borderRadius: 9,
+        backgroundColor: '#E5B52A',
+    },
+    botaoExcluir: {
+        flex: 1,
+        alignItems: 'center',
+        justifyContent: 'center',
+        minHeight: 40,
+        borderRadius: 9,
+        backgroundColor: '#9F5140',
+    },
+});

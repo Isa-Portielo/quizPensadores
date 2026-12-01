@@ -1,5 +1,5 @@
 import React from 'react';
-import {StyleSheet, Text, View, Image, TouchableOpacity} from 'react-native';
+import {StyleSheet, Text, View, Image, TouchableOpacity, FlatList} from 'react-native';
 
 const sociologos = [
     {
@@ -11,6 +11,7 @@ const sociologos = [
         conceitos: "Materialismo histórico, luta de classes, alienação.",
         obras: [
             {
+                id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -27,6 +28,7 @@ const sociologos = [
         conceitos: "Ação social, tipo ideal, autoridade.",
         obras: [
             {
+                id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -43,6 +45,7 @@ const sociologos = [
         conceitos: "Função social, anomia, consciência coletiva.",
         obras: [
             {
+                id: 1,  
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -55,10 +58,11 @@ const sociologos = [
         nome: "Michel Foucault",
         epoca: "1926 – 1984",
         local: "Poitiers, França",
-        imagem_S: require('../assets/foucalt.jpg'),
+        imagem_S: require('../assets/foucault.jpg'),
         conceitos: "Poder, disciplina, biopoder e biopolítica, genealogia, governamentalidade.",
         obras: [
             {
+                id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -75,6 +79,7 @@ const sociologos = [
         conceitos: " ",
        obras: [
             {
+                id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -91,6 +96,7 @@ const sociologos = [
         conceitos: " ",
        obras: [
             {
+                id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: " ",
                 ano_lancamento: 1900,
@@ -111,10 +117,8 @@ export default function Lst({navigation}){
       >
         <Image source = {item.imagem_S} style = {styles.listaImg}/>
         <View style={styles.listaDetalhes}>
-        <Text style={styles.textoF}>Nome:
-        <Text style={styles.textoN}> {item.nome}</Text></Text>
-        <Text style={styles.textoF}>Época:
-        <Text style={styles.textoN}> {item.epoca}</Text></Text>
+        <Text style={styles.rotulo}>Nome: <Text style={styles.valor}>{item.nome}</Text></Text>
+        <Text style={styles.rotulo}>Época: <Text style={styles.valor}>{item.epoca}</Text></Text>
       </View>
       </TouchableOpacity>
     )
@@ -122,7 +126,7 @@ export default function Lst({navigation}){
       <View style={styles.listaContainer}>
       <FlatList
         data={sociologos}
-        renderItem={criaitem}
+        renderItem={criaItem}
         keyExtractor={item => item.id.toString()}
         horizontal={true}
         showsHorizontalScrollIndicator={false}
@@ -131,3 +135,51 @@ export default function Lst({navigation}){
     </View>
     );
 }
+
+const styles = StyleSheet.create({
+    listaContainer: {
+        flex: 1,
+        justifyContent: 'center',
+        backgroundColor: '#FFF6D8',
+    },
+    contemFlatList: {
+        alignItems: 'center',
+        paddingHorizontal: 18,
+        paddingVertical: 20,
+    },
+    itemList: {
+        width: 230,
+        minHeight: 250,
+        flexDirection: 'column',
+        alignItems: 'center',
+        marginRight: 14,
+        padding: 14,
+        borderWidth: 1,
+        borderColor: '#F0C34A',
+        borderRadius: 14,
+        backgroundColor: '#FFFEFA',
+    },
+    listaImg: {
+        width: 180,
+        height: 150,
+        marginBottom: 12,
+        borderRadius: 10,
+        backgroundColor: '#FFE39B',
+    },
+    listaDetalhes: {
+        width: '100%',
+        alignItems: 'center',
+        gap: 8,
+    },
+    rotulo: {
+        color: '#C95118',
+        fontSize: 13,
+        fontWeight: '600',
+        textAlign: 'center',
+    },
+    valor: {
+        color: '#49382D',
+        fontSize: 14,
+        fontWeight: '500',
+    },
+});

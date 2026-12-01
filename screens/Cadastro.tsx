@@ -38,15 +38,15 @@ export default function Cadastro({banco, onCadastro, voltarLogin}: {
 
             <Text style={styles.titulo}>Cadastro</Text>
 
-            <Text style={styles.textoF}>Nome</Text>
+            <Text style={styles.rotulo}>Nome</Text>
 
             <TextInput style={styles.input} placeholder="Digite seu nome" value={nome} onChangeText={setNome} />
 
-            <Text style={styles.textoF}>E-mail</Text>
+            <Text style={styles.rotulo}>E-mail</Text>
 
             <TextInput style={styles.input} placeholder="Digite seu e-mail" value={email} onChangeText={setEmail}/>
 
-            <Text style={styles.textoF}>Senha</Text>
+            <Text style={styles.rotulo}>Senha</Text>
 
             <TextInput style={styles.input} placeholder="Crie uma senha" value={senha} onChangeText={setSenha} secureTextEntry/>
 
@@ -63,3 +63,57 @@ export default function Cadastro({banco, onCadastro, voltarLogin}: {
         </View>
     );
 }
+
+const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        justifyContent: 'center',
+        paddingHorizontal: 28,
+        paddingVertical: 36,
+        backgroundColor: '#FFF6D8',
+    },
+    titulo: {
+        marginBottom: 30,
+        color: '#49382D',
+        fontSize: 30,
+        fontWeight: '700',
+        textAlign: 'center',
+    },
+    rotulo: {
+        marginBottom: 8,
+        color: '#C95118',
+        fontSize: 14,
+        fontWeight: '600',
+    },
+    input: {
+        minHeight: 50,
+        marginBottom: 18,
+        paddingHorizontal: 16,
+        borderWidth: 1,
+        borderColor: '#EBC64F',
+        borderRadius: 12,
+        backgroundColor: '#FFFEFA',
+        color: '#49382D',
+        fontSize: 16,
+    },
+    botao: {
+        minHeight: 52,
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginTop: 6,
+        borderRadius: 12,
+        backgroundColor: '#E16B2D',
+    },
+    textoBotao: {
+        color: '#FFFCF5',
+        fontSize: 16,
+        fontWeight: '700',
+    },
+    link: {
+        marginTop: 22,
+        color: '#C95118',
+        fontSize: 14,
+        fontWeight: '600',
+        textAlign: 'center',
+    },
+});

@@ -1,7 +1,5 @@
 import React from 'react';
-import {StyleSheet, Text, View, Image, TouchableOpacity, ScrollView} from 'react-native';
-import * as Speech from  'expo-speech';
-
+import {StyleSheet, Text, View, Image, TouchableOpacity, ScrollView, FlatList} from 'react-native';
 
 export default function Detalhes_Sociologos({ route, navigation }) {
 
@@ -35,7 +33,7 @@ export default function Detalhes_Sociologos({ route, navigation }) {
 
     <View style={styles.container}>
 
-      <ScrollView>
+      <ScrollView contentContainerStyle={styles.conteudo}>
         <Text style={styles.titulo}>
           {sociologos.nome}
         </Text>
@@ -53,7 +51,7 @@ export default function Detalhes_Sociologos({ route, navigation }) {
           Conceitos: {sociologos.conceitos}
         </Text>
 
-        <Text style={styles.textoF}>
+        <Text style={styles.tituloSecao}>
           Obras:
         </Text>
 
@@ -81,3 +79,94 @@ export default function Detalhes_Sociologos({ route, navigation }) {
   );
 
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#FFF6D8',
+  },
+  conteudo: {
+    paddingHorizontal: 22,
+    paddingTop: 28,
+    paddingBottom: 22,
+  },
+  titulo: {
+    marginBottom: 8,
+    color: '#49382D',
+    fontSize: 28,
+    fontWeight: '700',
+  },
+  informacao: {
+    marginBottom: 14,
+    color: '#715846',
+    fontSize: 15,
+    lineHeight: 23,
+  },
+  imagem: {
+    width: '100%',
+    height: 260,
+    marginBottom: 18,
+    borderRadius: 16,
+    backgroundColor: '#FFE39B',
+    resizeMode: 'cover',
+  },
+  tituloSecao: {
+    marginTop: 4,
+    marginBottom: 12,
+    color: '#C95118',
+    fontSize: 18,
+    fontWeight: '700',
+  },
+  contemFlatList: {
+    paddingBottom: 8,
+  },
+  itemObra: {
+    width: 210,
+    minHeight: 230,
+    flexDirection: 'column',
+    alignItems: 'center',
+    marginRight: 12,
+    padding: 12,
+    borderWidth: 1,
+    borderColor: '#F0C34A',
+    borderRadius: 12,
+    backgroundColor: '#FFFEFA',
+  },
+  imagemObra: {
+    width: 150,
+    height: 130,
+    marginBottom: 10,
+    borderRadius: 8,
+    backgroundColor: '#FFE39B',
+  },
+  detalhesObra: {
+    width: '100%',
+    alignItems: 'center',
+  },
+  tituloObra: {
+    marginBottom: 6,
+    color: '#C95118',
+    fontSize: 15,
+    fontWeight: '700',
+    textAlign: 'center',
+  },
+  descricao: {
+    color: '#715846',
+    fontSize: 13,
+    lineHeight: 19,
+  },
+  botaoVoltar: {
+    minHeight: 50,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginHorizontal: 22,
+    marginBottom: 18,
+    borderRadius: 12,
+    backgroundColor: '#E16B2D',
+  },
+  textoBotao: {
+    color: '#FFFCF5',
+    fontSize: 15,
+    fontWeight: '700',
+  },
+});

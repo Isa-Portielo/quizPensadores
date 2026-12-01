@@ -63,10 +63,21 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
 
         async getAll (db:SQLite.SQLiteDatabase): Promise<Usuario[]>{
             return db.getAllAsync <Usuario>(
-                'SELECT * FROM usuarios ORDER BY'
+                'SELECT * FROM usuarios ORDER BY id'
             )
         },
-        
+        async getByEmail(db: SQLite.SQLiteDatabase, email: string): Promise<Usuario | null> {
+                return db.getFirstAsync<Usuario>(
+                    'SELECT * FROM usuarios WHERE email = ?',
+                    [email]
+                );
+            },
+            async login(db: SQLite.SQLiteDatabase, email: string, senha: string): Promise<Usuario | null> {
+                return db.getFirstAsync<Usuario>(
+                    'SELECT * FROM usuarios WHERE email = ? AND senha = ?',
+                    [email, senha]
+                );
+            },
         async contComentarios(db: SQLite.SQLiteDatabase, usuarioId: number): Promise<number>{
             const resultado = await db.getFirstAsync<{total: number}> (
                 'SELECT COUNT(*) AS total FROM comentarios WHERE usuario_id = ?',
@@ -84,7 +95,7 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
     export const dbService ={
         async create(
             db: SQLite.SQLiteDatabase,
-            nota: string,
+            nota: number,
             descricao: string,
             usuarioId: number
         ) {
@@ -103,12 +114,13 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
         async update(
             db: SQLite.SQLiteDatabase,
             id: number,
-            novaNota: string,
+            novaNota: number,
             novaDescricao: string,
+            usuarioId: number
         ){
             return db.runAsync(
                 'UPDATE comentarios SET nota = ?, descricao = ? WHERE id = ?',
-                [novaNota, novaDescricao, id]
+                [novaNota, novaDescricao, id, usuarioId]
             );
         },
 

@@ -13,7 +13,7 @@ const sociologos = [
             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
+                titulo: "O Capital",
                 ano_lancamento: 1900,
                 descricao: " "
             },

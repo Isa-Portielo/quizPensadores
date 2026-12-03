@@ -9,27 +9,31 @@ const sociologos = [
         local: "Tréveris, Alemanha",
         imagem_S: require('../assets/karl2.jpg'),
         conceitos: "Materialismo histórico, luta de classes, alienação.",
-        obras: [
+         obras: [
             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
                 titulo: "O Capital",
-                ano_lancamento: 1900,
-                descricao: " "
+                ano_lancamento: 1867,
+                descricao: `Analisa as leis, contradições e dinâmicas do modo de produção capitalista,
+                 abordando temas como exploração do trabalho, mais-valia e acumulação de capital.`
             },
             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Manifesto do Partido Comunista",
+                ano_lancamento: 1848,
+                descricao: `Escrito em parceria com Friedrich Engels,
+                 apresenta uma análise histórica das lutas de classes,
+                critica o capitalismo e defende a organização dos trabalhadores.`
             },
             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Manuscritos Econômico-Filosóficos",
+                ano_lancamento: 1844,
+                descricao: `Aborda temas como alienação do trabalhador,
+                 propriedade privada e as relações entre o ser humano e o trabalho na sociedade capitalista.`
             }
         ]
     },
@@ -44,23 +48,28 @@ const sociologos = [
             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "A Ética Protestante e o Espírito do Capitalismo",
+                ano_lancamento: 1905,
+                descricao: `Investiga como determinadas crenças religiosas, especialmente
+                 do protestantismo ascético, contribuíram para moldar a mentalidade e a 
+                 conduta econômica do capitalismo moderno.`
             },
             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Economia e Sociedade",
+                ano_lancamento: 1922,
+                descricao: `Analisa as formas de organização social, as relações de poder, 
+                a burocracia e os diferentes tipos de dominação.`
             },
             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "A Política como Vocação",
+                ano_lancamento: 1919,
+                descricao: `Analisa a política como atividade profissional,
+                 discutindo o Estado, o poder, a legitimidade da autoridade e a 
+                 responsabilidade ética dos políticos.`
             }
         ]
     },
@@ -72,26 +81,30 @@ const sociologos = [
         imagem_S: require('../assets/Durkheim.jpg'),
         conceitos: "Função social, anomia, consciência coletiva.",
         obras: [
-            {
+             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "O Suicídio",
+                ano_lancamento: 1897,
+                descricao: `Analisa o suicídio como um fato social, investigando como fatores sociais, 
+                como a integração e a regulação dos indivíduos na sociedade, influenciam suas taxas.`
             },
             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Da Divisão do Trabalho Social",
+                ano_lancamento: 1893,
+                descricao: `Investiga como a divisão do trabalho influencia a 
+                organização e a coesão das sociedades, apresentando os conceitos de solidariedade
+                 mecânica e solidariedade orgânica.`
             },
-            {
+             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "As Regras do Método Sociológico",
+                ano_lancamento: 1895,
+                descricao: `Apresenta os princípios metodológicos da sociologia
+                 como ciência e explica como estudar os fatos sociais de maneira objetiva e científica.`
             }
         ]
     },
@@ -103,26 +116,32 @@ const sociologos = [
         imagem_S: require('../assets/foucault.jpg'),
         conceitos: "Poder, disciplina, biopoder e biopolítica, genealogia, governamentalidade.",
         obras: [
-            {
+             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Vigiar e Punir",
+                ano_lancamento: 1975,
+                descricao: `Analisa a transformação dos sistemas penais e das 
+                formas de controle social no Ocidente, investigando como o poder atua sobre os
+                 indivíduos e seus comportamentos.`
             },
             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "História da Loucura",
+                ano_lancamento: 1961,
+                descricao: `Investiga como a sociedade ocidental construiu diferentes 
+                concepções sobre a loucura e como os indivíduos considerados loucos passaram a ser
+                 tratados e excluídos socialmente.`
             },
             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "As Palavras e as Coisas",
+                ano_lancamento: 1966,
+                descricao: `Analisa como o conhecimento e as formas de interpretar o mundo se 
+                transformaram ao longo da história, mostrando como cada época estabelece diferentes
+                 maneiras de pensar e produzir saberes.`
             }
         ]
     },
@@ -134,26 +153,31 @@ const sociologos = [
         imagem_S: require('../assets/lelia.jpeg'),
         conceitos: " ",
        obras: [
-             {
+              {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Por um Feminismo Afro-Latino-Americano",
+                ano_lancamento: 2020,
+                descricao: `Coletânea de ensaios, intervenções e diálogos produzidos
+                 por Lélia Gonzalez entre 1979 e 1994, abordando o feminismo negro, 
+                 o racismo e as relações de gênero e raça na América Latina.`
             },
             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Lugar de Negro",
+                ano_lancamento: 1982,
+                descricao: `Escrito em parceria com Carlos Hasenbalg, analisa as relações raciais no Brasil,
+                abordando o racismo, a desigualdade social e a posição da população negra na sociedade brasileira.`
             },
-            {
+             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Festas Populares no Brasil",
+                ano_lancamento: 1987,
+                descricao: `Aborda as manifestações culturais populares brasileiras, 
+                destacando a diversidade cultural e a influência das tradições afro-brasileiras
+                 na formação da identidade nacional.`
             }
         ]
     },
@@ -165,26 +189,29 @@ const sociologos = [
         imagem_S: require('../assets/bauman.jpg'),
         conceitos: " ",
        obras: [
-            {
+             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Modernidade Líquida",
+                ano_lancamento: 2000,
+                descricao: `Analisa a transição da sociedade contemporânea de um estado sólido e
+                previsível para um estado líquido, marcado pela fluidez, incerteza e rápidas transformações.`
             },
-            {
+             {
                 id: 2,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Globalização: As Consequências Humanas",
+                ano_lancamento: 1998,
+                descricao: `Investiga os impactos da globalização na sociedade, abordando as desigualdades
+                 sociais, a mobilidade e as diferenças entre grupos.`
             },
             {
                 id: 3,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Vida para Consumo",
+                ano_lancamento: 2007,
+                descricao: `Analisa como a sociedade contemporânea é organizada em torno do consumo e 
+                como a lógica do mercado influencia a construção das identidades e das relações sociais.`
             }
         ]
     }

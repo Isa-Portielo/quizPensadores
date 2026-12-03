@@ -132,7 +132,7 @@ const sociologos = [
         epoca: "1935 – 1994",
         local: "Belo Horizonte, Brasil",
         imagem_S: require('../assets/lelia.jpeg'),
-        conceitos: " ",
+        conceitos: "Amefricanidade, Pretuguês, racismo por denegação, crítica ao mito da democracia racial e feminismo negro.",
        obras: [
               {
                 id: 1,
@@ -163,7 +163,7 @@ const sociologos = [
         epoca: "1925 – 2017",
         local: "Poznań, Polônia",
         imagem_S: require('../assets/bauman.jpg'),
-        conceitos: " ",
+        conceitos: "Modernidade líquida, relações líquidas, individualismo, consumismo e fragilidade dos laços sociais.",
        obras: [
              {
                 id: 1,

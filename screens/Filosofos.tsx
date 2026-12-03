@@ -22,9 +22,9 @@ const filosofos = [
             {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "A República",
+                ano_lancamento: "380 a.C. - 375 a.C.",
+                descricao: "A República, escrita por Platão por volta de 375 a.C. em forma de diálogo protagonizado por Sócrates, investiga o que é a justiça tanto no indivíduo quanto na cidade ideal. Dividida em dez livros, a obra articula política, ética, teoria do conhecimento e educação para responder como organizar uma sociedade justa e formar pessoas virtuosas."
             },
             {
                 id: 2,
@@ -53,9 +53,9 @@ const filosofos = [
              {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Ética a Nicômaco",
+                ano_lancamento: "335 - 323 a.C.",
+                descricao: "Ética a Nicômaco é a principal obra de Aristóteles sobre moralidade e conduta humana, dividida em dez livros que investigam o que torna uma vida boa e plena. O título vem de Nicômaco, filho do filósofo, associado à organização ou à dedicatória do texto."
             },
             {
                 id: 2,
@@ -84,9 +84,9 @@ const filosofos = [
              {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "As Origens do Totalitarismo",
+                ano_lancamento: 1951,
+                descricao: "Publicado em 1951 por Hannah Arendt, As Origens do Totalitarismo investiga como surgiram e operaram os regimes totalitários do século XX, com foco principal no nazismo alemão e no stalinismo soviético. A obra sustenta que o totalitarismo é um fenômeno político inédito que busca a dominação total e transforma os seres humanos em supérfluos."
             },
             {
                 id: 2,
@@ -115,9 +115,9 @@ const filosofos = [
              {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "O Segundo Sexo",
+                ano_lancamento: 1949,
+                descricao: "O Segundo Sexo (Le Deuxième Sexe), publicado em 1949 pela filósofa Simone de Beauvoir, é um marco da filosofia existencialista e do feminismo que investiga por que as mulheres são historicamente tratadas como o "Outro" em relação aos homens. A obra parte da ideia central de que a subordinação feminina não é um destino biológico inevitável, mas uma construção social e cultural — sintetizada na famosa frase "Ninguém nasce mulher: torna-se mulher"."
             },
             {
                 id: 2,
@@ -146,9 +146,9 @@ const filosofos = [
              {
                 id: 1,
                 imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
+                titulo: "Ideias para adiar o fim do mundo",
+                ano_lancamento: 2019,
+                descricao: "Ideias para adiar o fim do mundo, publicado em 2019 por Ailton Krenak, reúne palestras e entrevistas que criticam a separação entre humanidade e natureza e propõem resistir à destruição ambiental e cultural por meio da diversidade de modos de viver."
             },
             {
                 id: 2,

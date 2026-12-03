@@ -136,7 +136,7 @@ const sociologos = [
        obras: [
               {
                 id: 1,
-                imagem_O: require('../assets/leliaporumfeminismoafrolatinoamericano.avif'),
+                imagem_O: require('../assets/leliaporumfeminismoafrolatinoamericano.png'),
                 titulo: "Por um Feminismo Afro-Latino-Americano",
                 ano_lancamento: 2020,
                 descricao: `Coletânea de ensaios, intervenções e diálogos produzidos por Lélia Gonzalez entre 1979 e 1994, abordando o feminismo negro, o racismo e as relações de gênero e raça na América Latina.`
@@ -232,8 +232,8 @@ const styles = StyleSheet.create({
         paddingVertical: 20,
     },
     itemList: {
-        width: 230,
-        minHeight: 250,
+        width: 300,
+        minHeight: 300,
         flexDirection: 'column',
         alignItems: 'center',
         marginRight: 14,
@@ -244,8 +244,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFEFA',
     },
     listaImg: {
-        width: 180,
-        height: 150,
+        width: 220,
+        height: 220,
         marginBottom: 12,
         borderRadius: 10,
         backgroundColor: '#FFE39B',

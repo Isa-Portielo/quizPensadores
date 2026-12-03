@@ -210,8 +210,8 @@ const styles = StyleSheet.create({
         paddingVertical: 20,
     },
     itemLista: {
-        width: 230,
-        minHeight: 250,
+        width: 300,
+        minHeight: 300,
         flexDirection: 'column',
         alignItems: 'center',
         marginRight: 14,
@@ -222,8 +222,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFEFA',
     },
     listaImg: {
-        width: 180,
-        height: 150,
+        width: 220,
+        height: 220,
         marginBottom: 12,
         borderRadius: 10,
         backgroundColor: '#FFE39B',

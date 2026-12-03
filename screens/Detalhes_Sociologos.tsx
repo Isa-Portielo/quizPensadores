@@ -13,7 +13,6 @@ export default function Detalhes_Sociologos({ route, navigation }) {
             })
         }
       >
-      <Text style={styles.informacao}>Clique para ver descrição  </Text>
     <View style={styles.itemObra}>
       <Image
         source={item.imagem_O}
@@ -29,6 +28,7 @@ export default function Detalhes_Sociologos({ route, navigation }) {
         <Text style={styles.informacao}>
           Ano: {item.ano_lancamento}
         </Text>
+        <Text style={styles.informacao}>Clique para ver descrição  </Text>
       </View>
     </View>
   </TouchableOpacity>
@@ -127,8 +127,8 @@ const styles = StyleSheet.create({
     paddingBottom: 8,
   },
   itemObra: {
-    width: 210,
-    minHeight: 230,
+    width: 250,
+    height: 450,
     flexDirection: 'column',
     alignItems: 'center',
     marginRight: 12,
@@ -139,8 +139,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFEFA',
   },
   imagemObra: {
-    width: 150,
-    height: 130,
+    width: 200,
+    height: 300,
     marginBottom: 10,
     borderRadius: 8,
     backgroundColor: '#FFE39B',

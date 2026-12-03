@@ -12,12 +12,10 @@ export default function Login({banco, onLogin, irCadastro}: {
     const [senha, setSenha] = useState('');
 
     async function entrar() {
-
         if (email === '' || senha === '') {
             Alert.alert('Atenção', 'Preencha todos os campos.');
             return;
         }
-
         const usuario = await usuarioService.login( banco, email, senha);
         if (usuario) {
             onLogin(usuario);
@@ -29,17 +27,12 @@ export default function Login({banco, onLogin, irCadastro}: {
 
     return (
         <View style={styles.container}>
-
             <Text style={styles.titulo}>Login</Text>
-
             <TextInput style={styles.input} placeholder="E-mail" value={email} onChangeText={setEmail} />
-
             <TextInput style={styles.input} placeholder="Senha" value={senha} onChangeText={setSenha} secureTextEntry/>
-
             <TouchableOpacity style={styles.botao} onPress={entrar}>
                 <Text style={styles.textoBotao}>Entrar</Text>
             </TouchableOpacity>
-
             <TouchableOpacity onPress={irCadastro}>
                 <Text style={styles.link}>Cadastre-se</Text>
             </TouchableOpacity>

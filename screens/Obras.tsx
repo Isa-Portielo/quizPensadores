@@ -2,7 +2,7 @@ import React from 'react';
 import {StyleSheet, Text, View, Image, TouchableOpacity, ScrollView} from 'react-native';
 import * as Speech from  'expo-speech';
 
-export default function Detalhes({ route, navigation }) {
+export default function Obras({ route, navigation }) {
 
   const {obras} = route.params;
 
@@ -17,56 +17,28 @@ export default function Detalhes({ route, navigation }) {
   };
 
   return (
-    <ScrollView
-      style={styles.scrollView}
-      contentContainerStyle={styles.container}
-    >
+    <ScrollView style={styles.scrollView}  contentContainerStyle={styles.container} >
 
-      <Image
-        source={obras.imagem_O}
-        style={styles.imagem}/>
+      <Image source={obras.imagem_O} style={styles.imagem}/>
 
+      <Text style={styles.titulo}> {obras.titulo} </Text>
 
-      <Text style={styles.titulo}>
-        {obras.titulo}
-      </Text>
-
-      <Text style={styles.informacao}>
-        Descrição: {obras.descricao}
-      </Text>
+      <Text style={styles.informacao}> Descrição: {obras.descricao} </Text>
 
 <View style={styles.botoesSpeech}>
-      <TouchableOpacity
-        style={styles.botaoSpeech}
-        onPress={lerDescricao}
-      >
-        <Text style={styles.textoBotao}>
-          Escutar Descrição
-        </Text>
+      <TouchableOpacity style={styles.botaoSpeech} onPress={lerDescricao}>
+        <Text style={styles.textoBotao}> Escutar Descrição </Text>
       </TouchableOpacity>
 
-      <TouchableOpacity
-        style={styles.botaoSpeech}
-        onPress={() => Speech.stop()}
-      >
-        <Text style={styles.textoBotao}>
-          Parar Escuta 
-           </Text>
+      <TouchableOpacity style={styles.botaoSpeech} onPress={() => Speech.stop()}>
+        <Text style={styles.textoBotao}> Parar Escuta </Text>
       </TouchableOpacity>
 </View>
-      <TouchableOpacity
-        style={styles.botaoVoltar}
-        onPress={() => navigation.goBack()}
-      >
-        <Text style={styles.textoBotao}>
-          Voltar
-        </Text>
+      <TouchableOpacity style={styles.botaoVoltar} onPress={() => navigation.goBack()}>
+        <Text style={styles.textoBotao}> Voltar </Text>
       </TouchableOpacity>
-
     </ScrollView>
-
   );
-
 }
 const styles = StyleSheet.create({
   container: {

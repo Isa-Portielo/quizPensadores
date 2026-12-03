@@ -18,7 +18,6 @@ export default function Cadastro({banco, onCadastro, voltarLogin}: {
             Alert.alert('Atenção', 'Preencha todos os campos.');
             return;
         }
-
         const usuarioExistente = await usuarioService.getByEmail( banco, email);
         if (usuarioExistente) {
             Alert.alert('Atenção', 'Este e-mail já está cadastrado.');
@@ -32,34 +31,21 @@ export default function Cadastro({banco, onCadastro, voltarLogin}: {
             }
         }
     }
-
     return (
         <View style={styles.container}>
-
             <Text style={styles.titulo}>Cadastro</Text>
-
             <Text style={styles.rotulo}>Nome</Text>
-
             <TextInput style={styles.input} placeholder="Digite seu nome" value={nome} onChangeText={setNome} />
-
             <Text style={styles.rotulo}>E-mail</Text>
-
             <TextInput style={styles.input} placeholder="Digite seu e-mail" value={email} onChangeText={setEmail}/>
-
             <Text style={styles.rotulo}>Senha</Text>
-
             <TextInput style={styles.input} placeholder="Crie uma senha" value={senha} onChangeText={setSenha} secureTextEntry/>
-
             <TouchableOpacity style={styles.botao} onPress={cadastrar}>
-                <Text style={styles.textoBotao}>Cadastrar</Text>
+                 <Text style={styles.textoBotao}>Cadastrar</Text>
             </TouchableOpacity>
-
             <TouchableOpacity onPress={voltarLogin}>
-                <Text style={styles.link}>
-                    Já possui uma conta? Faça login
-                </Text>
+                <Text style={styles.link}>  Já possui uma conta? Faça login </Text>
             </TouchableOpacity>
-
         </View>
     );
 }

@@ -7,12 +7,12 @@ const sociologos = [
         nome: "Karl Marx",
         epoca: "1818 – 1883",
         local: "Tréveris, Alemanha",
-        imagem_S: require('../assets/karl2.jpg'),
+        imagem_S: require ('../assets/karl2.jpg'),
         conceitos: "Materialismo histórico, luta de classes, alienação.",
          obras: [
             {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/capitalmarx.webp'),
                 titulo: "O Capital",
                 ano_lancamento: 1867,
                 descricao: `Analisa as leis, contradições e dinâmicas do modo de produção capitalista,
@@ -20,7 +20,7 @@ const sociologos = [
             },
             {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/manifesto.png'),
                 titulo: "Manifesto do Partido Comunista",
                 ano_lancamento: 1848,
                 descricao: `Escrito em parceria com Friedrich Engels,
@@ -29,7 +29,7 @@ const sociologos = [
             },
             {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/manuscritosmarx.png'),
                 titulo: "Manuscritos Econômico-Filosóficos",
                 ano_lancamento: 1844,
                 descricao: `Aborda temas como alienação do trabalhador,
@@ -47,7 +47,7 @@ const sociologos = [
         obras: [
             {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/maxeticaprotestanteeoespiritodocapitalismo.webp'),
                 titulo: "A Ética Protestante e o Espírito do Capitalismo",
                 ano_lancamento: 1905,
                 descricao: `Investiga como determinadas crenças religiosas, especialmente
@@ -56,7 +56,7 @@ const sociologos = [
             },
             {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/economiasociedadeweber.png'),
                 titulo: "Economia e Sociedade",
                 ano_lancamento: 1922,
                 descricao: `Analisa as formas de organização social, as relações de poder, 
@@ -64,7 +64,7 @@ const sociologos = [
             },
             {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/politicacomovocacaoweber.png'),
                 titulo: "A Política como Vocação",
                 ano_lancamento: 1919,
                 descricao: `Analisa a política como atividade profissional,
@@ -83,7 +83,7 @@ const sociologos = [
         obras: [
              {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/emilesui.webp'),
                 titulo: "O Suicídio",
                 ano_lancamento: 1897,
                 descricao: `Analisa o suicídio como um fato social, investigando como fatores sociais, 
@@ -91,7 +91,7 @@ const sociologos = [
             },
             {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/divisaotrabalho.png'),
                 titulo: "Da Divisão do Trabalho Social",
                 ano_lancamento: 1893,
                 descricao: `Investiga como a divisão do trabalho influencia a 
@@ -100,7 +100,7 @@ const sociologos = [
             },
              {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/regrasmetodosociologico.png'),
                 titulo: "As Regras do Método Sociológico",
                 ano_lancamento: 1895,
                 descricao: `Apresenta os princípios metodológicos da sociologia
@@ -118,7 +118,7 @@ const sociologos = [
         obras: [
              {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/foucaltvigiar.webp'),
                 titulo: "Vigiar e Punir",
                 ano_lancamento: 1975,
                 descricao: `Analisa a transformação dos sistemas penais e das 
@@ -127,7 +127,7 @@ const sociologos = [
             },
             {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/historialoucura.jpg'),
                 titulo: "História da Loucura",
                 ano_lancamento: 1961,
                 descricao: `Investiga como a sociedade ocidental construiu diferentes 
@@ -136,7 +136,7 @@ const sociologos = [
             },
             {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/aspalavras.png'),
                 titulo: "As Palavras e as Coisas",
                 ano_lancamento: 1966,
                 descricao: `Analisa como o conhecimento e as formas de interpretar o mundo se 
@@ -155,7 +155,7 @@ const sociologos = [
        obras: [
               {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/leliaporumfeminismoafrolatinoamericano.avif'),
                 titulo: "Por um Feminismo Afro-Latino-Americano",
                 ano_lancamento: 2020,
                 descricao: `Coletânea de ensaios, intervenções e diálogos produzidos
@@ -164,7 +164,7 @@ const sociologos = [
             },
             {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/lugardenegro.png'),
                 titulo: "Lugar de Negro",
                 ano_lancamento: 1982,
                 descricao: `Escrito em parceria com Carlos Hasenbalg, analisa as relações raciais no Brasil,
@@ -172,7 +172,7 @@ const sociologos = [
             },
              {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/festas.png'),
                 titulo: "Festas Populares no Brasil",
                 ano_lancamento: 1987,
                 descricao: `Aborda as manifestações culturais populares brasileiras, 
@@ -191,7 +191,7 @@ const sociologos = [
        obras: [
              {
                 id: 1,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/baumanmodernidadeliquida.jpg'),
                 titulo: "Modernidade Líquida",
                 ano_lancamento: 2000,
                 descricao: `Analisa a transição da sociedade contemporânea de um estado sólido e
@@ -199,7 +199,7 @@ const sociologos = [
             },
              {
                 id: 2,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/globalizacao.png'),
                 titulo: "Globalização: As Consequências Humanas",
                 ano_lancamento: 1998,
                 descricao: `Investiga os impactos da globalização na sociedade, abordando as desigualdades
@@ -207,7 +207,7 @@ const sociologos = [
             },
             {
                 id: 3,
-                imagem_O: require('../assets/icon.png'),
+                imagem_O: require('../assets/consumo.png'),
                 titulo: "Vida para Consumo",
                 ano_lancamento: 2007,
                 descricao: `Analisa como a sociedade contemporânea é organizada em torno do consumo e 

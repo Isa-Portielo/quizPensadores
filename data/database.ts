@@ -14,6 +14,7 @@ export interface Comentario {
     nota: number;
     descricao: string;
     usuario_id: number;
+    usuario_nome: string;
 }
 
 export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
@@ -107,7 +108,10 @@ export async function setupDatabase(): Promise<SQLite.SQLiteDatabase>{
 
         async getALL(db:SQLite.SQLiteDatabase): Promise<Comentario[]>{
             return db.getAllAsync<Comentario>(
-                'SELECT * FROM comentarios ORDER BY id DESC'
+                `SELECT comentarios.*, usuarios.nome AS usuario_nome
+                FROM comentarios
+                JOIN usuarios ON usuarios.id = comentarios.usuario_id
+                ORDER BY comentarios.id DESC`
             );
         },
 

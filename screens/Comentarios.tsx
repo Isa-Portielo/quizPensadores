@@ -111,6 +111,10 @@ export default function Comentarios({banco, usuario}: {
                 renderItem={({ item }) => (
                     <View style={styles.cartao}>
 
+                        <Text style={styles.nomeUsuario}>
+                            {item.usuario_nome}
+                        </Text>
+
                         <Text style={styles.nota}>
                             Nota: {item.nota}/5
                         </Text>
@@ -225,6 +229,12 @@ const styles = StyleSheet.create({
         borderColor: '#F0C34A',
         borderRadius: 12,
         backgroundColor: '#FFFEFA',
+    },
+    nomeUsuario: {
+        marginBottom: 6,
+        color: '#49382D',
+        fontSize: 14,
+        fontWeight: '700',
     },
     nota: {
         marginBottom: 8,

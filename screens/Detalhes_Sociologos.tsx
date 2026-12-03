@@ -5,6 +5,15 @@ export default function Detalhes_Sociologos({ route, navigation }) {
 
   const {sociologos} = route.params;
  const criaItem = ({item}) => (
+      <TouchableOpacity 
+        style={styles.titulo}
+        onPress = { () =>
+            navigation.navigate('Obras',{
+              obras: item
+            })
+        }
+      >
+      <Text style={styles.informacao}>Clique para ver descrição  </Text>
     <View style={styles.itemObra}>
       <Image
         source={item.imagem_O}
@@ -20,12 +29,9 @@ export default function Detalhes_Sociologos({ route, navigation }) {
         <Text style={styles.informacao}>
           Ano: {item.ano_lancamento}
         </Text>
-
-        <Text style={styles.descricao}>
-          {item.descricao}
-        </Text>
       </View>
     </View>
+  </TouchableOpacity>
   );
 
 
@@ -149,11 +155,6 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: '700',
     textAlign: 'center',
-  },
-  descricao: {
-    color: '#715846',
-    fontSize: 13,
-    lineHeight: 19,
   },
   botaoVoltar: {
     minHeight: 50,

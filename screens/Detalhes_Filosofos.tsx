@@ -5,6 +5,15 @@ export default function Detalhes_Filosofos({ route, navigation }) {
 
   const {filosofos} = route.params;
  const criaItem = ({item}) => (
+    <TouchableOpacity 
+         style={styles.titulo}
+         onPress = { () =>
+             navigation.navigate('Obras',{
+               obras: item
+             })
+         }
+       >
+       <Text style={styles.informacao}>Clique para ver descrição  </Text>
     <View style={styles.itemObra}>
       <Image
         source={item.imagem_O}
@@ -20,12 +29,9 @@ export default function Detalhes_Filosofos({ route, navigation }) {
         <Text style={styles.informacao}>
           Ano: {item.ano_lancamento}
         </Text>
-
-        <Text style={styles.descricao}>
-          {item.descricao}
-        </Text>
       </View>
     </View>
+     </TouchableOpacity>
   );
 
 

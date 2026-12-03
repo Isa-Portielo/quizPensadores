@@ -9,6 +9,7 @@ import { setupDatabase, Usuario } from './data/database';
 
 import Detalhes_Filosofos from './screens/Detalhes_Filosofos';
 import Detalhes_Sociologos from './screens/Detalhes_Sociologos';
+import Obras from './screens/Obras';
 import Login from './screens/Login';
 import Cadastro from './screens/Cadastro';
 
@@ -16,6 +17,7 @@ import Home from './screens/Home';
 import Filosofos from './screens/Filosofos';
 import Sociologos from './screens/Sociologos';
 import Comentarios from './screens/Comentarios';
+
 
 
 const Tab = createBottomTabNavigator();
@@ -93,6 +95,9 @@ const [banco, setBanco] = useState<SQLite.SQLiteDatabase | null>(null);
           options={{ tabBarButton: () => null, tabBarIcon: () => null, tabBarItemStyle: { display: 'none' } }}
         />
         <Tab.Screen name="Detalhes_Sociologos"  component={Detalhes_Sociologos}
+          options={{ tabBarButton: () => null, tabBarIcon: () => null, tabBarItemStyle: { display: 'none' } }}
+        />
+        <Tab.Screen name="Obras"  component={Obras}
           options={{ tabBarButton: () => null, tabBarIcon: () => null, tabBarItemStyle: { display: 'none' } }}
         />
       </Tab.Navigator>

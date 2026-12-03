@@ -9,29 +9,7 @@ const filosofos = [
         local: "Atenas, Grécia",
         imagem_F: require('../assets/socra.jpg'),
         conceitos: "Ironia socrática, maiêutica, ética e virtude, autoconhecimento.",
-       obras: [
-            {
-                id: 1,
-                imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
-            },
-            {
-                id: 2,
-                imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
-            },
-            {
-                id: 3,
-                imagem_O: require('../assets/icon.png'),
-                titulo: " ",
-                ano_lancamento: 1900,
-                descricao: " "
-            }
-        ]
+       obras: []
     },
      {
         id: 2,

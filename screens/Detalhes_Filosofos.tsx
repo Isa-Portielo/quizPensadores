@@ -55,6 +55,9 @@ export default function Detalhes_Filosofos({ route, navigation }) {
           Obras:
         </Text>
 
+    {filosofos.obras.length === 0 ? (
+      <Text>Este autor não possui nenhuma obra escrita.</Text>
+    ) : (
         <FlatList
         data={filosofos.obras}
         renderItem={criaItem}
@@ -63,6 +66,8 @@ export default function Detalhes_Filosofos({ route, navigation }) {
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.contemFlatList}
         />
+    )}
+    
       </ScrollView>
 
       <TouchableOpacity
